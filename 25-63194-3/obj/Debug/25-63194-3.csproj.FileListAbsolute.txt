@@ -1,0 +1,7 @@
+E:\DS Lab\25-63194-3\bin\Debug\25-63194-3.exe.config
+E:\DS Lab\25-63194-3\bin\Debug\25-63194-3.exe
+E:\DS Lab\25-63194-3\bin\Debug\25-63194-3.pdb
+E:\DS Lab\25-63194-3\obj\Debug\25-63194-3.csproj.AssemblyReference.cache
+E:\DS Lab\25-63194-3\obj\Debug\25-63194-3.csproj.CoreCompileInputs.cache
+E:\DS Lab\25-63194-3\obj\Debug\25-63194-3.exe
+E:\DS Lab\25-63194-3\obj\Debug\25-63194-3.pdb
